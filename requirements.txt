@@ -1,0 +1,41 @@
+# Fake Profile Detector
+
+ML-powered fake social profile detection for Instagram, Facebook, and Google.
+
+## Setup
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run
+
+```bash
+streamlit run app.py
+```
+
+The app will automatically open at **http://localhost:8501** in your browser.
+
+## Usage
+
+1. **Sidebar** — Select a Dataset (platform) and one or more ML Algorithms
+2. Click **▶ Train Models** — trains selected models and shows results
+3. Click **💾 Save Models** — saves trained models to `models/` folder
+
+## Tabs
+
+| Tab | Description |
+|-----|-------------|
+| 📊 Dataset | Dataset overview, class split, statistics, feature descriptions |
+| 🏋️ Model Training | Per-model metrics, confusion matrix, ROC curve, feature importance |
+| 🔍 Predict Profile | Enter profile values and get a fake/real verdict with probability gauge |
+
+## Models Available
+
+- Random Forest
+- Gradient Boosting
+- Logistic Regression
+- SVM
+- KNN
+- Decision Tree
+- Voting Ensemble (auto-created when 2+ models trained)
